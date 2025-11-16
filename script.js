@@ -147,11 +147,6 @@ document.addEventListener("DOMContentLoaded", () => {
     "transitionend",
     () => {
       document.body.classList.add("stickers-visible");
-      setTimeout(() => {
-        if (isPlaying) {
-          playPause();
-        }
-      }, 3000);
     },
     { once: true }
   );
